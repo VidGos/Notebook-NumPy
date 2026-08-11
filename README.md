@@ -2,7 +2,7 @@
 NumPy fundamentals and numerical data analysis.
 # NumPy Numerical Data Analysis
 
-A beginner-friendly Google Colab notebook demonstrating the basics of **NumPy** for numerical data analysis.
+A beginner-friendly notebook demonstrating the basics of **NumPy** for numerical data analysis.
 
 ## Topics Covered
 
